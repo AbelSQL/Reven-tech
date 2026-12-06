@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reven Tech — Web Design & Technology Services</title>
+  <meta name="description" content="Reven Tech designs and builds fast, beautiful websites and provides the technology services that keep your business running." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="logo" aria-label="Reven Tech home">
+        <span class="logo__mark">R</span>
+        <span class="logo__text">Reven<span>Tech</span></span>
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#work">Work</a>
+        <a href="#plans">Plans</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#contact" class="btn btn--small nav__cta">Start a project</a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="eyebrow reveal"><span class="dot"></span> Web design · Development · Tech services</p>
+        <h1 class="hero__title reveal">
+          We build websites<br />
+          that <em>work as hard</em><br />
+          as you do.
+        </h1>
+        <p class="hero__lead reveal">
+          Reven Tech is a design and technology studio. We craft fast, modern websites
+          and handle the tech behind them — hosting, email, security and support —
+          so you can focus on running your business.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#contact" class="btn">Get a free quote <span aria-hidden="true">→</span></a>
+          <a href="#services" class="btn btn--ghost">Explore services</a>
+        </div>
+
+        <div class="hero__terminal reveal" aria-hidden="true">
+          <div class="terminal__bar"><i></i><i></i><i></i><span>reven-tech ~ deploy</span></div>
+          <pre class="terminal__body"><code><span class="t-mute">$</span> reven build --site your-business
+<span class="t-ok">✓</span> Design system ready
+<span class="t-ok">✓</span> Pages optimized  <span class="t-mute">(98 perf score)</span>
+<span class="t-ok">✓</span> SSL &amp; security hardened
+<span class="t-ok">✓</span> Live on your domain
+<span class="t-accent">→</span> Ready for customers<span class="caret">_</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Web Design</span><b>✦</b><span>Web Development</span><b>✦</b><span>E‑Commerce</span><b>✦</b><span>UI / UX</span><b>✦</b><span>SEO</span><b>✦</b><span>Hosting &amp; Domains</span><b>✦</b><span>IT Support</span><b>✦</b><span>Maintenance</span><b>✦</b>
+        <span>Web Design</span><b>✦</b><span>Web Development</span><b>✦</b><span>E‑Commerce</span><b>✦</b><span>UI / UX</span><b>✦</b><span>SEO</span><b>✦</b><span>Hosting &amp; Domains</span><b>✦</b><span>IT Support</span><b>✦</b><span>Maintenance</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">01 — Services</p>
+          <h2>Everything your business needs <em>online</em>.</h2>
+          <p class="section__sub">One team for design, build and the technology underneath. No juggling five different vendors.</p>
+        </div>
+
+        <div class="services">
+          <article class="service reveal">
+            <span class="service__num">01</span>
+            <div class="service__icon">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M7 21h10"/></svg>
+            </div>
+            <h3>Web Design</h3>
+            <p>Custom, on-brand designs that look sharp on every screen and guide visitors toward contacting you.</p>
+            <ul class="tags"><li>Landing pages</li><li>Business sites</li><li>Redesigns</li></ul>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__num">02</span>
+            <div class="service__icon">
+              <svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+            </div>
+            <h3>Web Development</h3>
+            <p>Clean, fast, secure code. From simple sites to web apps, CMS setups and custom integrations.</p>
+            <ul class="tags"><li>HTML / React</li><li>WordPress</li><li>Web apps</li></ul>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__num">03</span>
+            <div class="service__icon">
+              <svg viewBox="0 0 24 24"><path d="M3 4h2l2.5 11h11L21 7H6.5"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>
+            </div>
+            <h3>E‑Commerce</h3>
+            <p>Online stores that are easy to manage and easy to buy from — payments, products and shipping set up right.</p>
+            <ul class="tags"><li>Shopify</li><li>WooCommerce</li><li>Payments</li></ul>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__num">04</span>
+            <div class="service__icon">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5M8 11h6M11 8v6"/></svg>
+            </div>
+            <h3>SEO &amp; Growth</h3>
+            <p>Technical SEO, Google Business setup, analytics and speed tuning so the right people find you.</p>
+            <ul class="tags"><li>On-page SEO</li><li>Analytics</li><li>Local search</li></ul>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__num">05</span>
+            <div class="service__icon">
+              <svg viewBox="0 0 24 24"><path d="M6 18a4 4 0 010-8 6 6 0 0111.5-1.5A4.5 4.5 0 0118 18H6z"/></svg>
+            </div>
+            <h3>Hosting, Domains &amp; Email</h3>
+            <p>We register, host and manage it all — domains, SSL, business email and daily backups.</p>
+            <ul class="tags"><li>Cloud hosting</li><li>SSL</li><li>Business email</li></ul>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__num">06</span>
+            <div class="service__icon">
+              <svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3>IT Support &amp; Maintenance</h3>
+            <p>Updates, security monitoring, fixes and friendly help when something breaks. We keep things running.</p>
+            <ul class="tags"><li>Monitoring</li><li>Updates</li><li>Help desk</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section section--alt" id="process">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">02 — Process</p>
+          <h2>From first call to <em>launch day</em>.</h2>
+          <p class="section__sub">A simple, transparent process. You always know what's happening and what's next.</p>
+        </div>
+
+        <ol class="process">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Discover</h3>
+            <p>We learn your goals, customers and competitors, then agree on scope, timeline and budget.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3>Design</h3>
+            <p>Wireframes and visual designs you can click through. We refine until it feels right.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3>Build</h3>
+            <p>We develop, connect your tools and test on every device and browser.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <h3>Launch &amp; Support</h3>
+            <p>We go live, train your team and stay on hand for updates, hosting and support.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <p class="eyebrow">03 — Work</p>
+            <h2>The kind of sites <em>we build</em>.</h2>
+          </div>
+          <a href="#contact" class="link-arrow">Discuss your project →</a>
+        </div>
+
+        <div class="work">
+          <a href="#contact" class="project project--lg reveal">
+            <div class="project__visual pv-1">
+              <div class="mock">
+                <div class="mock__bar"><i></i><i></i><i></i></div>
+                <div class="mock__hero"></div>
+                <div class="mock__row"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="project__meta">
+              <span>Business website</span>
+              <h3>Service company site</h3>
+              <p>Lead-focused site with booking, reviews and local SEO.</p>
+            </div>
+          </a>
+          <a href="#contact" class="project reveal">
+            <div class="project__visual pv-2">
+              <div class="mock mock--shop">
+                <div class="mock__bar"><i></i><i></i><i></i></div>
+                <div class="mock__grid"><span></span><span></span><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="project__meta">
+              <span>E‑Commerce</span>
+              <h3>Online store</h3>
+              <p>Product catalog, checkout and inventory in one place.</p>
+            </div>
+          </a>
+          <a href="#contact" class="project reveal">
+            <div class="project__visual pv-3">
+              <div class="mock mock--app">
+                <div class="mock__side"></div>
+                <div class="mock__chart"><span></span><span></span><span></span><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="project__meta">
+              <span>Web app</span>
+              <h3>Client dashboard</h3>
+              <p>Custom portal with logins, data and reporting.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY ============ -->
+    <section class="section section--alt why">
+      <div class="container why__inner">
+        <div class="reveal">
+          <p class="eyebrow">04 — Why Reven Tech</p>
+          <h2>Design taste.<br /><em>Engineering</em> discipline.</h2>
+        </div>
+        <ul class="why__list">
+          <li class="reveal"><strong>Mobile-first, always.</strong> Every page is designed for phones first, then scaled up.</li>
+          <li class="reveal"><strong>Built for speed.</strong> Lightweight code and optimized images for fast load times and better rankings.</li>
+          <li class="reveal"><strong>You own everything.</strong> Your domain, your content, your code. No lock-in.</li>
+          <li class="reveal"><strong>One point of contact.</strong> Design, development, hosting and support from a single team.</li>
+          <li class="reveal"><strong>Clear pricing.</strong> Fixed quotes up front. No surprise invoices.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PLANS ============ -->
+    <section class="section" id="plans">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">05 — Plans</p>
+          <h2>Pick a starting <em>point</em>.</h2>
+          <p class="section__sub">Every project is quoted to fit. These packages show what's typically included.</p>
+        </div>
+
+        <div class="plans">
+          <div class="plan reveal">
+            <h3>Starter</h3>
+            <p class="plan__desc">For new businesses that need a professional presence fast.</p>
+            <ul>
+              <li>Up to 5 pages</li>
+              <li>Mobile-friendly design</li>
+              <li>Contact form &amp; maps</li>
+              <li>Basic SEO setup</li>
+              <li>1 month support</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--block" data-plan="Starter">Request quote</a>
+          </div>
+
+          <div class="plan plan--featured reveal">
+            <span class="plan__badge">Most popular</span>
+            <h3>Business</h3>
+            <p class="plan__desc">For growing companies that want a site that brings in leads.</p>
+            <ul>
+              <li>Up to 15 pages</li>
+              <li>Custom design system</li>
+              <li>CMS so you can edit content</li>
+              <li>Full SEO &amp; analytics</li>
+              <li>Hosting, SSL &amp; email setup</li>
+              <li>3 months support</li>
+            </ul>
+            <a href="#contact" class="btn btn--block" data-plan="Business">Request quote</a>
+          </div>
+
+          <div class="plan reveal">
+            <h3>Commerce &amp; Custom</h3>
+            <p class="plan__desc">For online stores, web apps and complex integrations.</p>
+            <ul>
+              <li>E‑commerce or custom app</li>
+              <li>Payments &amp; integrations</li>
+              <li>User accounts &amp; dashboards</li>
+              <li>Performance &amp; security hardening</li>
+              <li>Ongoing care plan</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--block" data-plan="Commerce & Custom">Request quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section section--alt" id="faq">
+      <div class="container faq__inner">
+        <div class="reveal">
+          <p class="eyebrow">06 — FAQ</p>
+          <h2>Questions, <em>answered</em>.</h2>
+        </div>
+        <div class="faq">
+          <details class="reveal">
+            <summary>How long does a website take?</summary>
+            <p>Most business websites take 2–6 weeks depending on size and how quickly content is ready. Stores and custom apps take longer; we'll give you a timeline before we start.</p>
+          </details>
+          <details class="reveal">
+            <summary>Can I update the website myself?</summary>
+            <p>Yes. We can set up an easy content editor so you can change text, images and blog posts without touching code — and we'll show you how.</p>
+          </details>
+          <details class="reveal">
+            <summary>Do you redesign existing websites?</summary>
+            <p>Absolutely. We'll review your current site, keep what works, and rebuild the rest to be faster, cleaner and easier to use.</p>
+          </details>
+          <details class="reveal">
+            <summary>Do you provide hosting and maintenance?</summary>
+            <p>Yes. We offer managed hosting, domains, business email, backups, security updates and support on a simple monthly plan.</p>
+          </details>
+          <details class="reveal">
+            <summary>What do you need from me to get started?</summary>
+            <p>A short call about your business and goals. If you have a logo, photos or text, great — if not, we can help with those too.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner">
+        <div class="contact__intro reveal">
+          <p class="eyebrow">07 — Contact</p>
+          <h2>Let's build something <em>great</em>.</h2>
+          <p class="section__sub">Tell us about your project and we'll get back to you within one business day with ideas and a quote.</p>
+          <ul class="contact__details">
+            <!-- TODO: replace with your real contact details -->
+            <li><span>Email</span><a href="mailto:hello@reventech.com">hello@reventech.com</a></li>
+            <li><span>Phone</span><a href="tel:+10000000000">+1 (000) 000‑0000</a></li>
+            <li><span>Hours</span>Mon–Fri, 9am–6pm</li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="contactForm" novalidate>
+          <div class="form__row">
+            <label>
+              <span>Your name</span>
+              <input type="text" name="name" required autocomplete="name" />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required autocomplete="email" />
+            </label>
+          </div>
+          <label>
+            <span>Company <small>(optional)</small></span>
+            <input type="text" name="company" autocomplete="organization" />
+          </label>
+          <fieldset class="chips">
+            <legend>What do you need?</legend>
+            <label><input type="checkbox" name="service" value="Web Design" /><span>Web design</span></label>
+            <label><input type="checkbox" name="service" value="Development" /><span>Development</span></label>
+            <label><input type="checkbox" name="service" value="E-Commerce" /><span>E‑commerce</span></label>
+            <label><input type="checkbox" name="service" value="SEO" /><span>SEO</span></label>
+            <label><input type="checkbox" name="service" value="Hosting" /><span>Hosting &amp; email</span></label>
+            <label><input type="checkbox" name="service" value="IT Support" /><span>IT support</span></label>
+          </fieldset>
+          <label>
+            <span>Plan</span>
+            <select name="plan" id="planSelect">
+              <option value="">Not sure yet</option>
+              <option>Starter</option>
+              <option>Business</option>
+              <option>Commerce &amp; Custom</option>
+            </select>
+          </label>
+          <label>
+            <span>Tell us about your project</span>
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn btn--block">Send message <span aria-hidden="true">→</span></button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#top" class="logo">
+          <span class="logo__mark">R</span>
+          <span class="logo__text">Reven<span>Tech</span></span>
+        </a>
+        <p class="footer__tag">Web design &amp; technology services.</p>
+      </div>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#work">Work</a>
+        <a href="#plans">Plans</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Reven Tech. All rights reserved.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
