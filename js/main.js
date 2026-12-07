@@ -1,4 +1,4 @@
-// Reven Tech — interactions
+// Bright Layer — interactions
 document.documentElement.classList.add("js");
 
 // Year in footer
@@ -58,7 +58,7 @@ document.querySelectorAll("[data-plan]").forEach((btn) =>
 // NOTE: there is no backend yet. Connect this to a form service
 // (e.g. Formspree, Netlify Forms) or your own API by setting FORM_ENDPOINT.
 const FORM_ENDPOINT = ""; // e.g. "https://formspree.io/f/xxxxxxx"
-const CONTACT_EMAIL = "hello@reventech.com"; // fallback used when no endpoint is set
+const CONTACT_EMAIL = "hello@brightlayerweb.com"; // fallback used when no endpoint is set
 
 const form = document.getElementById("contactForm");
 const status = form.querySelector(".form__status");
