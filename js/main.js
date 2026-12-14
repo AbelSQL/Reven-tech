@@ -46,66 +46,86 @@ if ("IntersectionObserver" in window) {
   revealEls.forEach((el) => el.classList.add("is-visible"));
 }
 
+// Policy dropdown
+const drop = document.querySelector(".nav__drop");
+if (drop) {
+  const dropBtn = drop.querySelector(".nav__drop-btn");
+  const setDrop = (open) => {
+    drop.classList.toggle("is-open", open);
+    dropBtn.setAttribute("aria-expanded", String(open));
+  };
+  dropBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    setDrop(!drop.classList.contains("is-open"));
+  });
+  document.addEventListener("click", (e) => { if (!drop.contains(e.target)) setDrop(false); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && drop.classList.contains("is-open")) { setDrop(false); dropBtn.focus(); }
+  });
+}
+
 // Plan buttons preselect the plan in the contact form
 const planSelect = document.getElementById("planSelect");
 document.querySelectorAll("[data-plan]").forEach((btn) =>
   btn.addEventListener("click", () => {
-    planSelect.value = btn.dataset.plan;
+    if (planSelect) planSelect.value = btn.dataset.plan;
   })
 );
 
-// Contact form
-// NOTE: there is no backend yet. Connect this to a form service
-// (e.g. Formspree, Netlify Forms) or your own API by setting FORM_ENDPOINT.
-const FORM_ENDPOINT = ""; // e.g. "https://formspree.io/f/xxxxxxx"
-const CONTACT_EMAIL = "hello@brightlayerweb.com"; // fallback used when no endpoint is set
-
+// Contact form (only on the home page)
 const form = document.getElementById("contactForm");
-const status = form.querySelector(".form__status");
+if (form) {
+  // NOTE: there is no backend yet. Connect this to a form service
+  // (e.g. Formspree, Netlify Forms) or your own API by setting FORM_ENDPOINT.
+  const FORM_ENDPOINT = ""; // e.g. "https://formspree.io/f/xxxxxxx"
+  const CONTACT_EMAIL = "hello@brightlayerweb.com"; // fallback used when no endpoint is set
 
-form.addEventListener("submit", async (e) => {
-  e.preventDefault();
-  status.classList.remove("is-error");
+  const status = form.querySelector(".form__status");
 
-  let valid = true;
-  form.querySelectorAll("[required]").forEach((field) => {
-    const ok = field.value.trim() && field.checkValidity();
-    field.classList.toggle("is-invalid", !ok);
-    if (!ok) valid = false;
-  });
-  if (!valid) {
-    status.textContent = "Please fill in your name, a valid email and a short message.";
-    status.classList.add("is-error");
-    return;
-  }
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    status.classList.remove("is-error");
 
-  const data = new FormData(form);
-  const services = data.getAll("service").join(", ") || "Not specified";
-
-  if (FORM_ENDPOINT) {
-    try {
-      const res = await fetch(FORM_ENDPOINT, {
-        method: "POST",
-        body: data,
-        headers: { Accept: "application/json" },
-      });
-      if (!res.ok) throw new Error();
-      form.reset();
-      status.textContent = "Thanks! Your message is on its way — we'll reply within one business day.";
-    } catch {
-      status.textContent = "Something went wrong. Please email us directly.";
+    let valid = true;
+    form.querySelectorAll("[required]").forEach((field) => {
+      const ok = field.value.trim() && field.checkValidity();
+      field.classList.toggle("is-invalid", !ok);
+      if (!ok) valid = false;
+    });
+    if (!valid) {
+      status.textContent = "Please fill in your name, a valid email and a short message.";
       status.classList.add("is-error");
+      return;
     }
-    return;
-  }
 
-  // Fallback: open the visitor's email app with the details filled in
-  const body =
-    `Name: ${data.get("name")}\nEmail: ${data.get("email")}\nCompany: ${data.get("company") || "-"}\n` +
-    `Services: ${services}\nPlan: ${data.get("plan") || "Not sure yet"}\n\n${data.get("message")}`;
-  window.location.href =
-    `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("New project enquiry")}&body=${encodeURIComponent(body)}`;
-  status.textContent = "Opening your email app to send the details…";
-});
+    const data = new FormData(form);
+    const services = data.getAll("service").join(", ") || "Not specified";
 
-form.addEventListener("input", (e) => e.target.classList.remove("is-invalid"));
+    if (FORM_ENDPOINT) {
+      try {
+        const res = await fetch(FORM_ENDPOINT, {
+          method: "POST",
+          body: data,
+          headers: { Accept: "application/json" },
+        });
+        if (!res.ok) throw new Error();
+        form.reset();
+        status.textContent = "Thanks! Your message is on its way — we'll reply within one business day.";
+      } catch {
+        status.textContent = "Something went wrong. Please email us directly.";
+        status.classList.add("is-error");
+      }
+      return;
+    }
+
+    // Fallback: open the visitor's email app with the details filled in
+    const body =
+      `Name: ${data.get("name")}\nEmail: ${data.get("email")}\nCompany: ${data.get("company") || "-"}\n` +
+      `Services: ${services}\nPlan: ${data.get("plan") || "Not sure yet"}\n\n${data.get("message")}`;
+    window.location.href =
+      `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("New project enquiry")}&body=${encodeURIComponent(body)}`;
+    status.textContent = "Opening your email app to send the details…";
+  });
+
+  form.addEventListener("input", (e) => e.target.classList.remove("is-invalid"));
+}
